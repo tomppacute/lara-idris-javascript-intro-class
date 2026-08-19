@@ -1,0 +1,67 @@
+nav {
+    display: flex;
+    justify-content: center;
+    gap:15px;
+    position: sticky;
+}
+
+body {
+    background:rgb(26, 21, 28);
+}
+
+h1 {
+    font-size: 40px;
+    color:lightskyblue;
+    font-style: italic;
+}
+
+h2 {
+    font-size: 23px;
+    color:lightskyblue;
+}
+
+section {
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+p {
+    color:aliceblue;
+    font-size: 17px;
+}
+
+#Experience-List ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#Experience-List li {
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    color:aliceblue;
+}
+
+#Social-Media-Links ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+#Social-Media-Links li {
+    font-size: 16px;
+    color:aliceblue;
+}
+
+a {
+    font-size: 20px;
+    color:#C8A2C8;
+}
